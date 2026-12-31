@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170b1b">
+<title>Midnight Surprise — For Jannat ♡</title>
+<style>
+:root{--pink:#f5a9c1;--gold:#f0d19a;--cream:#fff5f0;--muted:#d9c2ce}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% -10%,#67324f 0%,#2b142b 38%,#120a18 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px}
+.wrap{width:min(920px,92%);margin:auto;padding:28px 0 70px;position:relative}
+nav{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+nav span:first-child{color:var(--pink)}
+.hero{text-align:center;padding:76px 8px 55px}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:normal;font-size:clamp(48px,10vw,92px);line-height:1;margin:20px 0 12px}
+h1 em{color:var(--pink)}
+.lead{font-size:clamp(16px,3vw,20px);line-height:1.8;color:var(--muted);max-width:660px;margin:0 auto}
+.datepill{display:inline-block;border:1px solid #a96c83;border-radius:30px;padding:11px 18px;margin-top:25px;color:#ffdce7;font:11px Arial,sans-serif;letter-spacing:2px}
+.countbox{margin:8px auto 34px;text-align:center;padding:30px 18px;border:1px solid #9b6078;border-radius:24px;background:linear-gradient(145deg,#51243fbb,#211329dd);box-shadow:0 18px 65px #0005}
+.countbox h2{font-weight:normal;color:var(--pink);font-size:27px;margin:0 0 8px}
+.countbox p{color:var(--muted);font:13px Arial,sans-serif;letter-spacing:1px}
+.timer{display:flex;justify-content:center;gap:clamp(8px,3vw,22px);margin:24px 0 10px}
+.unit{min-width:64px;padding:13px 8px;border-radius:14px;background:#ffffff0b;border:1px solid #ffffff1b}
+.num{display:block;font:clamp(27px,6vw,43px) Arial,sans-serif;color:#fff0f4;font-variant-numeric:tabular-nums}
+.unit small{display:block;margin-top:7px;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:1.5px}
+#status{color:#ffe1eb;font-size:16px;line-height:1.6}
+section{margin:22px 0;padding:clamp(25px,5vw,45px);border:1px solid #75445b;border-radius:22px;background:linear-gradient(145deg,#48223a99,#1e1228dd);box-shadow:0 16px 55px #0003}
+h2{font-size:29px;font-weight:normal;color:var(--pink);margin:0 0 20px}
+p{font-size:17px;line-height:1.95;color:#f3e4e9;margin:0 0 16px}
+.sig{color:var(--gold);font-style:italic;font-size:20px;margin-top:24px}
+.center{text-align:center}
+.soft{color:var(--muted)}
+.divider{width:75px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:27px auto}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:22px}
+.mini{padding:20px;border:1px solid #ffffff18;border-radius:15px;background:#ffffff08;line-height:1.75;color:#f4dfe7}
+.mini b{display:block;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:2px;margin-bottom:8px}
+button{border:0;border-radius:30px;padding:15px 25px;background:linear-gradient(110deg,#f7b6ca,#df8ca9);color:#301525;font-weight:bold;cursor:pointer;font-size:14px;box-shadow:0 8px 25px #e99ab544}
+button:hover{filter:brightness(1.07)}
+.reveal{display:none;margin-top:25px;text-align:left;padding:24px;border:1px dashed #c17f9a;border-radius:16px;background:#ffffff08}
+.reveal.show{display:block;animation:rise .7s ease}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.dua{font-size:clamp(20px,4vw,27px);font-style:italic;line-height:1.8;color:#ffe3eb}
+footer{text-align:center;padding:35px 12px 0;color:#bda6b1;font:11px Arial,sans-serif;letter-spacing:1.5px;line-height:2.2}
+.heart{color:var(--pink)}
+@media(max-width:560px){.hero{padding-top:60px}.cards{grid-template-columns:1fr}.unit{min-width:58px}.countbox{padding:25px 10px}p{font-size:16px}}
+</style>
+</head>
+<body>
+<div id="lockscreen" style="position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(ellipse at 50% 0%,#67324f 0%,#2b142b 42%,#120a18 85%);">
+  <div style="max-width:560px">
+    <div style="font:11px Arial,sans-serif;letter-spacing:4px;color:#f0d19a;text-transform:uppercase">A little surprise is waiting ✨</div>
+    <div style="font-size:clamp(48px,10vw,76px);color:#f5a9c1;margin:22px 0">Jannat ♡</div>
+    <p style="font:17px/1.8 Georgia,serif;color:#fff5f0">This little page has been kept safe for a special moment. 💗<br>It will open just one minute before the new year. 🎆</p>
+    <div id="unlockTimer" style="font:clamp(30px,7vw,48px) Arial,sans-serif;color:#fff0f4;font-variant-numeric:tabular-nums;margin:25px 0">--:--:--</div>
+    
+  </div>
+</div>
+<div class="wrap" id="mainContent" style="visibility:hidden">
+<nav><span>A little universe for Jannat ♡</span><span>31.12.2026</span></nav>
+<header class="hero">
+<div class="eyebrow">Before the clock turns a new page</div>
+<h1>For <em>Jannat</em></h1>
+<p class="lead">A little surprise, a thousand feelings, and so many duas — all wrapped into one page, just for you.</p>
+<div class="datepill">21 JUNE 2026 · A DAY CLOSE TO MY HEART</div>
+</header>
+
+<div class="countbox">
+<h2>Our New Year moment ✨</h2>
+<p>COUNTING DOWN TO 2027 ✨</p>
+<div class="timer">
+<div class="unit"><span class="num" id="days">00</span><small>DAYS</small></div>
+<div class="unit"><span class="num" id="hours">00</span><small>HOURS</small></div>
+<div class="unit"><span class="num" id="mins">00</span><small>MINUTES</small></div>
+<div class="unit"><span class="num" id="secs">00</span><small>SECONDS</small></div>
+</div>
+<div id="status">A new year is getting closer… and I have a little wish for you. ♡</div>
+</div>
+
+<section>
+<h2>Meri Jannat, meri ek dil ki baat… 💖</h2>
+<p>21 June 2026… 💗 yeh tareekh mere liye sirf calendar ka ek din nahi. Yeh woh din hai jab tumne mujhe apni zindagi ke humsafar ke taur par qabool kiya. 🥹 Shayad tumhein andaza bhi na ho ke tumhara woh faisla aur woh lamha mere dil mein kitni khaas jagah rakhta hai.</p>
+<p>Jannat, main chahta hoon ke tum yeh baat hamesha yaad rakho: tumhari izzat mere liye bohat qeemti hai. Tumhari khushi, tumhara sukoon, tumhari sehat 🌷 aur tumhare khwab ✨ — main in sab ke liye dil se achha chahta hoon. Main perfect nahi hoon, mujh se ghaltiyan bhi hoti hain, lekin main har din behtar insaan banna chahta hoon. 🤍</p>
+<p>Kabhi kabhi dil mein itni baatein hoti hain ke samajh nahi aata kahan se shuru karun. Bas itna kehna hai ke tum meri zindagi ki ek bohat pyari dua 🤲 aur ek khoobsurat umeed ho. 💖 Tumhari muskurahat 😊 ka khayal bhi din ko halka aur khoobsurat bana deta hai. Tumhari chhoti chhoti baatein, tumhara hansna, tumhara apne andaaz mein baat karna — yeh sab yaadein mere liye bohat qeemti hain. 🫶</p>
+<p>Main chahta hoon ke jab tum kabhi yeh page dobara kholo, tumhein yaad aaye ke kisi ne tumhare liye dil se itni saari achhi duaen maangi thin. Main tumhein sirf khushiyon ke dinon mein nahi, balkay mushkil dinon mein bhi samajhne aur izzat dene ki koshish karna chahta hoon. Mohabbat mere liye sirf khoobsurat alfaaz nahi; ❤️ is mein sabr, wafadari, zimmedari aur ek doosre ka khayal rakhna bhi shamil hai.</p>
+<p>Faasla zaroor hai, lekin main chahta hoon ke hamare darmiyan hamesha sachai, bharosa 🤝, sabr aur izzat rahe. Hum ek doosre ko samjhein, ek doosre ki baat sunain, aur mushkil waqt mein bhi narmi aur achhe akhlaq ka daaman na chhorein. 🌹</p>
+<p class="sig">Tumhare liye bohat si achhi duaon ke saath — Haris ♡ 🤲</p>
+</section>
+
+<section>
+<h2>2027 ke naam, meri taraf se… 🌙✨</h2>
+<p>Meri dua hai 🤲 ke naya saal tumhari zindagi mein aisi khushiyan laaye jin ka tumne kabhi khwab dekha ho. Tumhari mehnat rang laaye, tumhare dil ko sukoon mile, tumhare ghar mein barkat ho 🏡, aur tumhein har subah koi nayi umeed mile. 🌅</p>
+<p>Jab kabhi din mushkil ho, Allah tumhare liye aasani ke raaste khol de. 🤍 Jab tum thak jao, tumhein himmat de. Jab tum kisi faislay mein uljho, tumhein behtareen raasta dikhaye. Aur jab tum khush ho, tumhari khushi ko aur barha de. 🌸</p>
+<div class="cards">
+<div class="mini"><b>💗 FOR YOUR HEART</b>May your heart always find peace, comfort, and reasons to smile. 🥰</div>
+<div class="mini"><b>🌟 FOR YOUR DREAMS</b>May your hard work bring beautiful results and halal success. 🌟</div>
+<div class="mini"><b>🌷 FOR YOUR DAYS</b>May every day bring health, safety, kindness, and barakah. 🤲</div>
+<div class="mini"><b>🫶 FOR OUR JOURNEY</b>May we grow with patience, honesty, understanding, and respect. ❤️</div>
+</div>
+</section>
+
+<section class="center">
+<div class="eyebrow">A little message waiting for midnight 💌</div>
+<h2>Jab 12 baj jayen… 🕛💞</h2>
+<p>Countdown khatam hone ke baad yeh surprise khud-ba-khud khul jayega. Agar tum 12 ke baad page kholo, toh bhi yeh tumhara intezar kar raha hoga.</p>
+<div class="divider"></div>
+<div id="midnight" class="reveal show">
+<p class="dua">Happy New Year 2027, Jannat! 🎉🤍</p>
+<p>Ek naya saal shuru ho gaya hai 🎆, aur main chahta hoon ke is saal ka pehla paigham tum tak mohabbat ❤️, izzat aur dua 🤲 ke saath pohanche.</p>
+<p>Main Allah se dua karta hoon ke agar hum ek doosre ke haq mein behtar hain aur Allah ne humein ek saath likha hai, toh woh humein halal, izzat wale aur khoobsurat tareeqe se jald mila de. 🤍 Aur agar hamare liye koi aur faisla behtar hai, toh Allah humein us mein khair ata farmaye aur apne faislay par razi rehne wala dil de.</p>
+<p>Ya Allah, Jannat ko hamesha apni hifazat mein rakhna. Uske dil se pareshani door karna, uski sehat achhi rakhna, uske naseeb mein khushiyan, kamyabi aur sukoon likhna. Uski har jaiz dua qabool farmana. Hamare darmiyan mohabbat ke saath samajh, sabr, wafadari aur izzat bhi qaim rakhna. Ameen summa ameen. 🤲✨</p>
+<p>Jannat, main tumhare aane wale har din ke liye achha chahta hoon. Tum apne khwab poore karna 🌟, apna khayal rakhna, Allah ke qareeb rehna aur kabhi apni qeemat bhoolna mat. Tum izzat, narmi aur khushi ki haqdaar ho. 🌷 Kaash har naya din tumhare liye ek pyari si khabar laaye, har raat tumhein sukoon de, aur har dua tumhein Allah ki rehmat ke aur qareeb kar de.</p>
+<p>Aur haan, jab kabhi tumhein lage ke tum akeli apni fikron se lad rahi ho, yaad rakhna ke tumhare liye khair maangne wali duaen hain. 🤲 Main chahta hoon ke hamari kahani mein jaldbazi se zyada samajh, waadon se zyada amal, aur alfaaz se zyada sachai ho. 💞 Agar Allah ne milna likha, toh InshaAllah woh mulaqat bhi bohat khoobsurat hogi.</p>
+<p>Chahe aane wala waqt jaisa bhi ho, meri dua hai ke Allah usay hamare liye behtareen bana de. InshaAllah, jo hamare haq mein khair hoga wohi hoga. Aur agar Allah ne milna likha, toh woh din bhi apne khoobsurat waqt par zaroor aayega. Ameen. 🤍🌙</p>
+<p class="sig">Naye saal ki pehli dua tumhare naam. — Haris ♡</p>
+</div>
+</section>
+
+<section class="center">
+<h2>One last wish… 🥹💗</h2>
+<p class="dua">“Allah tumhari zindagi ko rehmat se, tumhare dil ko sukoon se, aur tumhare mustaqbil ko khair aur barkat se bhar de.”</p>
+<div class="divider"></div>
+<p>Happy New Year, Jannat. 🎉 May you smile a little more 😊, worry a little less, and feel Allah’s mercy in every season of life.</p>
+<p class="sig">With sincere duas, Haris <span class="heart">♡</span> 🤲</p>
+</section>
+<footer>MADE WITH CARE, GOOD WISHES & COUNTLESS DUAS<br>21.06.2026 → 01.01.2027 · A NEW CHAPTER</footer>
+</div>
+<script>
+const target = new Date('2027-01-01T00:00:00+05:00').getTime();
+const unlockAt = target - 60000;
+const lockscreen = document.getElementById('lockscreen');
+const mainContent = document.getElementById('mainContent');
+let opened = false;
+
+function revealWebsite(){
+  if(opened) return;
+  opened = true;
+  lockscreen.style.display = 'none';
+  mainContent.style.visibility = 'visible';
+  updateCountdown();
+}
+
+function updateCountdown(){
+  const now = Date.now();
+  if(now >= unlockAt) revealWebsite();
+
+  const diff = Math.max(0, target-now);
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor((diff%86400000)/3600000);
+  const m=Math.floor((diff%3600000)/60000);
+  const s=Math.floor((diff%60000)/1000);
+
+  if(!opened){
+    const untilOpen = Math.max(0, unlockAt-now);
+    const hh=Math.floor(untilOpen/3600000);
+    const mm=Math.floor((untilOpen%3600000)/60000);
+    const ss=Math.floor((untilOpen%60000)/1000);
+    document.getElementById('unlockTimer').textContent =
+      String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0');
+    return;
+  }
+
+  document.getElementById('days').textContent=String(d).padStart(2,'0');
+  document.getElementById('hours').textContent=String(h).padStart(2,'0');
+  document.getElementById('mins').textContent=String(m).padStart(2,'0');
+  document.getElementById('secs').textContent=String(s).padStart(2,'0');
+  document.getElementById('status').textContent=now>=target
+    ? 'It is 2027 now — your midnight surprise is waiting below. Happy New Year! ♡'
+    : 'Just a little more… a new year and a heartfelt wish are almost here. ♡';
+}
+updateCountdown();
+setInterval(updateCountdown,250);
+</script>
+</body>
+</html>
